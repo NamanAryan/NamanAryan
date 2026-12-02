@@ -24,7 +24,7 @@
 ## 💼 Experience
 
 **Software Engineering Intern** — Namma Yatri (Moving Tech Innovations), Bengaluru · Oct 2026 – present
-- Working across backend (**Haskell**) and frontend on the driver platform
+- Working across backend (**Haskell**) and frontend (**React Native**)
 
 **Full-Stack Developer Intern** — CyberTech Systems Ltd. · Jun – Aug 2026
 - Built the **CyberPulse Admin Portal** in ASP.NET MVC 5, split cleanly from a Node.js/Express public viewer
