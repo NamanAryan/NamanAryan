@@ -52,6 +52,7 @@
 ### Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
@@ -72,6 +73,7 @@
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 ### AI / ML
 
@@ -102,7 +104,7 @@ Reconciliation engine that matches payment-gateway transactions against ledger e
 
 ---
 
-### 🔮 [The Drifting Oracle](https://github.com/NamanAryan/The-Drifting-Oracle)
+### 🔮 The Drifting Oracle
 Credit-risk prediction system that notices when its own model starts going stale — **FastAPI, XGBoost, LangGraph, React, Kubernetes**
 
 - Champion/Challenger models with drift detection and automatic retraining
@@ -111,7 +113,7 @@ Credit-risk prediction system that notices when its own model starts going stale
 
 ---
 
-### 📄 [Document AI Platform](https://github.com/NamanAryan/document-ai-platform)
+### 📄 Document AI Platform
 Ask questions about your documents and get answers with sources — **FastAPI, LangChain, ChromaDB, Ollama**
 
 - Runs fully local, streams answers with citations
@@ -160,8 +162,14 @@ AI-powered AML & fraud detection for blockchain transactions
 
 ## 📈 Coding Journey
 
-- Solved **150+ DSA problems** and finished **NeetCode 150**
-- Comfortable with arrays, trees, graphs and backtracking
+- Completed **NeetCode 150** and **LeetCode SQL 50**
+- Comfortable with arrays, trees, graphs, backtracking and DP
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/naman_aryan_?theme=dark&font=Fira%20Code&ext=heatmap" />
+
+</div>
 
 ---
 
